@@ -10,7 +10,7 @@ export const keySize = 8192
 export const connectionTimeout = 10_000
 export const queryTimeout = 15_000
 
-const require = createRequire(new URL('../vendor/entry.cjs', import.meta.url))
+const require = createRequire(import.meta.url)
 
 export function clientLibrary<T>(name: string): T {
   return require(name) as T

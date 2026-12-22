@@ -4,7 +4,7 @@
     "type": "git",
     "url": "git+https://github.com/AUTO-MASC-Project/auto-mas-plugin-storage-postgres.git"
   },
-  "version": "0.2.1",
+  "version": "0.4.0",
   "author": {
     "name": "Alirea",
     "url": "https://github.com/Alirea10"
@@ -41,24 +41,20 @@
   },
   "autoMas": {
     "id": "storage-postgres",
-    "abi": 1,
-    "hostDependencies": {
-      "cordis": "4.0.0-rc.13",
-      "@auto-mas/plugin-sdk": "~0.2.0"
-    }
+    "abi": 1
   },
   "devDependencies": {
     "@auto-mas/plugin-sdk": "0.2.0",
     "@types/node": "24.19.2",
     "@types/pg": "8.15.6",
     "cordis": "4.0.0-rc.13",
-    "pg": "8.23.1",
     "schemastery": "3.18.0",
     "typescript": "6.0.2"
   },
   "peerDependencies": {
-    "@auto-mas/plugin-sdk": "~0.2.0",
-    "@auto-mas/runtime": "^0.12.0"
+    "@auto-mas/plugin-sdk": "~0.4.0",
+    "@auto-mas/runtime": "^0.14.0",
+    "cordis": "4.0.0-rc.13"
   },
   "packageManager": "yarn@4.14.1",
   "scripts": {
@@ -70,5 +66,8 @@
     "@auto-mas/runtime": {
       "optional": true
     }
+  },
+  "dependencies": {
+    "pg": "8.23.1"
   }
 }
